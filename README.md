@@ -38,9 +38,9 @@ It helps track business performance by providing insights into revenue, customer
 
 ## 📷 Dashboard Preview
 
-*(Add a screenshot of your dashboard here)*  
-For example:  
-![Pizza Dashboard Screenshot](your_image_link_here)
+<p align="center">
+  <img src="images/pizza_dashboard.png" alt="Pizza Dashboard Screenshot" width="800">
+</p>
 
 ---
 
