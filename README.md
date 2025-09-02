@@ -39,7 +39,10 @@ It helps track business performance by providing insights into revenue, customer
 ## 📷 Dashboard Preview
 
 <p align="center">
-  <img src="images/pizza_dashboard.png" alt="Pizza Dashboard Screenshot" width="800">
+  <img src="home page.jpeg" alt="Pizza Dashboard Screenshot" width="800">
+</p>
+<p align="center">
+  <img src="Best-worst sellers.jpeg" alt="Pizza Dashboard Screenshot" width="800">
 </p>
 
 ---
